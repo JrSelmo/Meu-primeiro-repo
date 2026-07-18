@@ -1,1 +1,0 @@
-Primeiro exercicio CUBOS-ACADAMY
